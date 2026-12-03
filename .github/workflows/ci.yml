@@ -16,8 +16,7 @@ concurrency:
 jobs:
   angular:
     name: 🅰️ Angular
-    # TODO: pin to the v1.0.0 tag commit SHA once shared-workflows#1 is released.
-    uses: foundation29org/shared-workflows/.github/workflows/angular-ci.yml@f3b24fa7c055af5a8d09097e3bf99da7093e3499 # feat/1-angular-ci
+    uses: foundation29org/shared-workflows/.github/workflows/angular-ci.yml@0c361d2db3cfd1e2cf25c27a74c60cbabb0edc97 # v1.0.0
     with:
       node-version: '22'
       copy-env-samples: true
