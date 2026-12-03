@@ -1,0 +1,22 @@
+name: 🔄 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  angular:
+    name: 🅰️ Angular
+    uses: foundation29org/shared-workflows/.github/workflows/angular-ci.yml@0c361d2db3cfd1e2cf25c27a74c60cbabb0edc97 # v1.0.0
+    with:
+      node-version: '22'
+      copy-env-samples: true
